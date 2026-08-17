@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi there, I'm Rana Muhammad Ali 👋
 
-<!--
-**ranamuhammadali378-sys/ranamuhammadali378-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Flutter Developer | Software Engineering Student
 
-Here are some ideas to get you started:
+I'm a Software Engineering student passionate about building practical desktop and mobile applications with **Flutter & Dart**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm working on real-world projects and improving my skills in software development, UI design, state management, and application architecture.
+
+### 🚀 Current Project
+
+**Ameer-e-Milat Traders — Inventory Management System**
+
+A Flutter desktop application designed for inventory and business management.
+
+Key features include:
+
+- 📦 Product & inventory management
+- 🧾 Sales and invoice management
+- 👥 Customer management
+- 📊 Reports and dashboard
+- 📅 Expiry date & batch number tracking
+- 💰 Stock and business records
+- 🔄 Sales & purchase returns
+
+### 🛠️ Technologies & Tools
+
+- Flutter
+- Dart
+- Provider
+- Git & GitHub
+- Firebase
+- SQL
+- Windows Desktop Development
+
+### 📚 Currently Learning
+
+- Advanced Flutter development
+- State Management
+- Clean project architecture
+- Database integration
+- Professional software development practices
+
+### 🎯 My Goal
+
+To become a professional Flutter developer and build reliable, useful software solutions for real-world businesses.
+
+---
+
+⭐ Thanks for visiting my profile!
