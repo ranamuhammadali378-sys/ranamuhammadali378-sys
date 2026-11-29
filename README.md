@@ -1,49 +1,91 @@
-# Hi there, I'm Rana Muhammad Ali 👋
+Hi, I'm Rana Muhammad Ali 👋
 
-## Flutter Developer | Software Engineering Student
+Flutter & Web Developer | BS Software Engineering
 
-I'm a Software Engineering student passionate about building practical desktop and mobile applications with **Flutter & Dart**.
+I'm a Software Engineering student passionate about building practical mobile, desktop, and web applications.
 
-Currently, I'm working on real-world projects and improving my skills in software development, UI design, state management, and application architecture.
+I enjoy turning ideas into useful software solutions through Flutter, Dart, and modern web technologies. I am continuously improving my programming, problem-solving, and software development skills through hands-on projects.
 
-### 🚀 Current Project
+🚀 About Me
 
-**Ameer-e-Milat Traders — Inventory Management System**
+- 🎓 BS Software Engineering at COMSATS University
+- 📱 Working with Flutter and Dart
+- 🌐 Exploring modern Web Development
+- 🔥 Working with Firebase and database integration
+- 💻 Building real-world software projects
+- 🌱 Learning backend development and scalable software architecture
 
-A Flutter desktop application designed for inventory and business management.
+🛠️ Technical Skills
 
-Key features include:
-
-- 📦 Product & inventory management
-- 🧾 Sales and invoice management
-- 👥 Customer management
-- 📊 Reports and dashboard
-- 📅 Expiry date & batch number tracking
-- 💰 Stock and business records
-- 🔄 Sales & purchase returns
-
-### 🛠️ Technologies & Tools
+Mobile & Desktop
 
 - Flutter
 - Dart
 - Provider
-- Git & GitHub
+
+Web Development
+
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- Express.js
+
+Database & Backend
+
 - Firebase
-- SQL
-- Windows Desktop Development
+- SQLite
+- REST APIs
 
-### 📚 Currently Learning
+Tools
 
-- Advanced Flutter development
-- State Management
-- Clean project architecture
-- Database integration
-- Professional software development practices
+- Git & GitHub
+- VS Code
+- Android Studio
 
-### 🎯 My Goal
+💼 Featured Projects
 
-To become a professional Flutter developer and build reliable, useful software solutions for real-world businesses.
+🌾 FarmerHub
+
+A Flutter-based agricultural marketplace with Firebase integration, authentication, and product management.
+
+"View Repository" (https://github.com/ranamuhammadali378-sys/farmer_hub)
+
+🏪 Ameer-e-Milat Traders
+
+A Flutter desktop inventory and business management application for managing products, stock, sales, and business records.
+
+"View Repository" (https://github.com/ranamuhammadali378-sys/ameer_e_milat_traders)
+
+📦 Real-Time Order Tracker
+
+A web development project exploring REST APIs, Socket.IO, JSON-RPC, and Server-Sent Events.
+
+"View Repository" (https://github.com/ranamuhammadali378-sys/real-time-order-tracker)
+
+🔐 Enterprise Identity Security Gateway
+
+A Node.js and Express-based project exploring authentication and identity security concepts.
+
+"Explore Repositories" (https://github.com/ranamuhammadali378-sys?tab=repositories)
+
+📚 Currently Learning
+
+- Advanced Flutter Development
+- Modern Web Development
+- Backend Development
+- Database Management
+- Software Architecture
+- API Integration
+
+🤝 Connect With Me
+
+- 💻 GitHub: "My GitHub" (https://github.com/ranamuhammadali378-sys)
+- 💼 LinkedIn: "My LinkedIn" (https://www.linkedin.com/in/rana-muhammad-ali/)
+- 🌐 Portfolio: "My Portfolio" (https://rana-ali-portfolio.vercel.app/)
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my GitHub profile!
+
+Learning, building, and growing as a software developer.
